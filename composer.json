@@ -1,5 +1,5 @@
 {
-    "name": "phpboot/context",
+    "name": "pengdeyou/phpboot-context",
     "description": "PHP 家族的 请求上下文统一抽象：键值容器、快照跨线程传递、渲染与脱敏（对齐家族 CONTEXT-BEHAVIOR 规范 E01~E20）",
     "type": "library",
     "license": "Apache-2.0",
